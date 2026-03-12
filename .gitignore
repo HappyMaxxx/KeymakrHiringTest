@@ -1,0 +1,7 @@
+# Files
+.env
+*.pyc
+
+# Directories
+.venv/
+__pycache__/
